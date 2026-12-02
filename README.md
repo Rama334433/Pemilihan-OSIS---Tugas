@@ -1,4 +1,4 @@
-# Pemilihan-OSIS---Tugas
+# Tugas Akhir --- Pemilihan-OSIS---
 
 Tugas Akhir semester pelajaran BASIS DATA oleh ibu Reza
 
